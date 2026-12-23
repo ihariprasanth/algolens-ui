@@ -1,6 +1,8 @@
 # AlgoLens UI
 
-An interactive **React + Vite** algorithm visualizer covering **sorting step replay** (`Bubble`, `Insertion`, `Merge`, `Quick`) and **grid pathfinding** (`BFS`, `DFS`, `Dijkstra`, `A*`) with deterministic **Vitest** unit tests.
+**Live Demo:** https://algolens-ui.vercel.app
+
+An interactive **React + Vite** algorithm visualizer covering **sorting step replay** (`Bubble`, `Insertion`, `Merge`, `Quick`) and **grid pathfinding** (`BFS`, `DFS`, `Dijkstra`, `A*`) with deterministic **Vitest** unit tests, styled with a **Swiss Editorial Paper Lab** light theme.
 
 ## Problem
 
